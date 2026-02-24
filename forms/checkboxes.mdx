@@ -1,0 +1,76 @@
+---
+title: "Checkboxes"
+description: "Checkbox styling with Pico CSS."
+---
+
+Language preferences:EnglishFrenchMandarinThaiDothraki
+```html
+<fieldset>
+  <legend>Language preferences:</legend>
+  <label>
+    <input type="checkbox" name="english" checked />
+    English
+  </label>
+  <label>
+    <input type="checkbox" name="french" checked />
+    French
+  </label>
+  <label>
+    <input type="checkbox" name="mandarin" />
+    Mandarin
+  </label>
+  <label>
+    <input type="checkbox" name="thai" />
+    Thai
+  </label>
+  <label aria-disabled="true">
+    <input type="checkbox" name="dothraki" disabled />
+    Dothraki
+  </label>
+</fieldset>
+```
+
+## Horizontal stacking
+Language preferences:HindiSwahiliNa'vi
+```html
+<fieldset>
+  <legend>Language preferences:</legend>
+  <input type="checkbox" id="hindi" name="hindi" checked />
+  <label htmlFor="hindi">Hindi</label>
+  <input type="checkbox" id="swahili" name="swahili" />
+  <label htmlFor="swahili">Swahili</label>
+  <input type="checkbox" id="navi" name="navi" disabled />
+  <label htmlFor="navi" aria-disabled="true">Na'vi</label>
+</fieldset>
+```
+
+## Indeterminate
+
+You can change a checkbox to an indeterminate state by setting the indeterminate property to true.Indeterminate
+```html
+<label>
+  <input type="checkbox" id="indeterminate" name="indeterminate" />
+  Indeterminate
+</label>
+
+<script>
+  const checkbox = document.querySelector('#indeterminate');
+  checkbox.indeterminate = true;
+</script>
+
+```
+
+## Validation states
+
+Validation states are provided with aria-invalid.ValidInvalid
+```html
+<label>
+  <input type="checkbox" name="valid" aria-invalid="false" />
+  Valid
+</label>
+
+<label>
+  <input type="checkbox" name="invalid" aria-invalid="true" />
+  Invalid
+</label>
+```

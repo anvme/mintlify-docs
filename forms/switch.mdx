@@ -1,0 +1,48 @@
+---
+title: "Switch"
+description: "Toggle switch component with Pico CSS."
+---
+
+I agree to the TermsI want to receive updates
+```html
+<fieldset>
+  <label>
+    <input name="terms" type="checkbox" role="switch" />
+    I agree to the Terms
+  </label>
+  <label>
+    <input name="opt-in" type="checkbox" role="switch" checked />
+    Receive news and offers
+  </label>
+</fieldset>
+```
+
+## Disabled
+Publish on my profileChange my password at next login
+```html
+<fieldset>
+  <label>
+    <input name="publish" type="checkbox" role="switch" disabled />
+    Publish on my profile
+  </label>
+  <label>
+    <input name="change-password" type="checkbox" role="switch" checked disabled />
+    Change my password at next login
+  </label>
+</fieldset>
+```
+
+## Validation states
+Enable two-factor authenticationAutomatic subscription renewal
+```html
+<fieldset>
+  <label>
+    <input name="2fa" type="checkbox" role="switch" aria-invalid="false" />
+    Enable two-factor authentication
+  </label>
+  <label>
+    <input name="subscription" type="checkbox" role="switch" aria-invalid="true" />
+    Automatic subscription renewal
+  </label>
+</fieldset>
+```

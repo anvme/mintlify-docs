@@ -1,0 +1,44 @@
+---
+title: "Container"
+description: "Use .container for a centered viewport or .container-fluid for a full-width layout."
+---
+
+Pico includes six default breakpoints. These breakpoints can be customized with Sass.
+
+| Device | Breakpoint | Viewport |
+|---|---|---|
+| Extra small | &lt;576px | 100% |
+| Small | ≥576px | 510px |
+| Medium | ≥768px | 700px |
+| Large | ≥1024px | 950px |
+| Extra large | ≥1280px | 1200px |
+| Extra extra large | ≥1536px | 1450px |
+
+.container and .container-fluid are not available in the class‑less version (see Semantic containers for an alternative).
+## Fixed width
+
+.container provides a centered container with a fixed width.
+```html
+<body>
+  <main class="container">
+    ...
+  </main>
+</body>
+```
+
+## Fluid width
+
+.container-fluid provides a full-width container.
+```html
+<body>
+  <main class="container-fluid">
+    ...
+  </main>
+</body>
+```
+
+## Semantic containers
+
+In the classless version, `<header>`, `<main>`, and `<footer>` inside `<body>` act as containers to define a centered or a fluid viewport.
+
+See Class-less version.

@@ -1,0 +1,65 @@
+---
+title: "Textarea"
+description: "Textarea styling with Pico CSS."
+---
+
+```html
+<textarea
+  name="bio"
+  placeholder="Write a professional short bio..."
+  aria-label="Professional short bio"
+>
+</textarea>
+```
+
+## Disabled textarea
+Disabled
+```html
+<textarea name="disabled" disabled>
+  Disabled
+</textarea>
+```
+
+## Read-only textarea
+Read-only
+```html
+<textarea name="read-only" readonly>
+  Read-only
+</textarea>
+```
+
+## Validation states
+
+Validation states are provided with aria-invalid.ValidInvalid
+```html
+<textarea name="valid" aria-invalid="false">
+  Valid
+</textarea>
+
+<textarea name="invalid" aria-invalid="true">
+  Invalid
+</textarea> 
+```
+
+Helper texts, defined with `<small>` below the textarea, inherit the validation state color.ValidLooks good!InvalidPlease provide a valid value!
+```html
+<textarea
+  name="valid"
+  aria-invalid="false"
+  aria-describedby="valid-helper"
+>
+  Valid
+</textarea>
+<small id="valid-helper">Looks good!</small>
+
+<textarea
+  name="invalid"
+  aria-invalid="true"
+  aria-describedby="invalid-helper"
+>
+  Invalid
+</textarea>
+<small id="invalid-helper">
+  Please provide a valid value!
+</small>
+```

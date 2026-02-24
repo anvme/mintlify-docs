@@ -1,122 +1,113 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "theme": "maple",
+  "name": "Pico CSS",
+  "description": "Minimal CSS Framework for Semantic HTML — Elegant styles for all native HTML elements without .classes and dark mode automatically enabled.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#546b2f",
+    "light": "#f8faf5",
+    "dark": "#1b2b09"
   },
-  "favicon": "/favicon.svg",
   "navigation": {
-    "tabs": [
+    "groups": [
       {
-        "tab": "Guides",
-        "groups": [
-          {
-            "group": "Getting started",
-            "pages": [
-              "index",
-              "quickstart",
-              "development"
-            ]
-          },
-          {
-            "group": "Customization",
-            "pages": [
-              "essentials/settings",
-              "essentials/navigation"
-            ]
-          },
-          {
-            "group": "Writing content",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
-            ]
-          }
+        "group": "Getting Started",
+        "pages": [
+          "index",
+          "version-picker",
+          "color-schemes",
+          "classless",
+          "conditional",
+          "rtl"
         ]
       },
       {
-        "tab": "API reference",
-        "groups": [
-          {
-            "group": "API documentation",
-            "pages": [
-              "api-reference/introduction"
-            ]
-          },
-          {
-            "group": "Endpoint examples",
-            "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
-            ]
-          }
+        "group": "Customization",
+        "pages": [
+          "css-variables",
+          "sass",
+          "colors"
+        ]
+      },
+      {
+        "group": "Layout",
+        "pages": [
+          "container",
+          "landmarks-section",
+          "grid",
+          "overflow-auto"
+        ]
+      },
+      {
+        "group": "Content",
+        "pages": [
+          "typography",
+          "link",
+          "button",
+          "table"
+        ]
+      },
+      {
+        "group": "Forms",
+        "pages": [
+          "forms/index",
+          "forms/input",
+          "forms/textarea",
+          "forms/select",
+          "forms/checkboxes",
+          "forms/radios",
+          "forms/switch",
+          "forms/range"
+        ]
+      },
+      {
+        "group": "Components",
+        "pages": [
+          "accordion",
+          "card",
+          "dropdown",
+          "group",
+          "loading",
+          "modal",
+          "nav",
+          "progress",
+          "tooltip"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "v2",
+          "mission",
+          "usage-scenarios",
+          "brand",
+          "built-with"
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    ]
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/logo-light.svg",
+    "dark": "/logo-dark.svg",
+    "href": "https://picocss.com"
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "label": "GitHub",
+        "href": "https://github.com/picocss/pico"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "label": "Get Started",
+      "href": "/index"
     }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "github": "https://github.com/picocss/pico",
+      "x": "https://x.com/piaborern"
     }
   }
 }

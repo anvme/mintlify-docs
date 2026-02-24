@@ -1,0 +1,63 @@
+---
+title: "Select"
+description: "Select dropdown styling with Pico CSS."
+---
+
+Select your favorite cuisine...ItalianJapaneseIndianThaiFrench
+```html
+<select name="favorite-cuisine" aria-label="Select your favorite cuisine..." required>
+  <option selected disabled value="">
+    Select your favorite cuisine...
+  </option>
+  <option>Italian</option>
+  <option>Japanese</option>
+  <option>Indian</option>
+  <option>Thai</option>
+  <option>French</option>
+</select>
+```
+
+## Select multiple
+Select your favorite snacks...CheeseFruitsNutsChocolateCrackers
+```html
+<select aria-label="Select your favorite snacks..." multiple size="6">
+  <option disabled>
+    Select your favorite snacks...
+  </option>
+  <option>Cheese</option>
+  <option selected>Fruits</option>
+  <option selected>Nuts</option>
+  <option>Chocolate</option>
+  <option>Crackers</option>
+</select>
+```
+
+## Disabled select
+Select a meal type...
+```html
+<select name="meal-type" aria-label="Select a meal type..." disabled>
+  <option>Select a meal type...</option>
+  <option>...</option>
+</select>
+```
+
+## Validation states
+
+Validation states are provided with aria-invalid.Select your favorite pizza topping...PepperoniMushroomsOnionsGreen PeppersOlivesGreat choice!Select your favorite pizza topping...PepperoniMushroomsOnionsGreen PeppersOlivesPlease select your favorite pizza topping!
+```html
+<select aria-invalid="false">
+  ...
+</select>
+<small>Great choice!</small>
+
+<select required aria-invalid="true">
+  ...
+</select>
+<small>
+  Please select your favorite pizza topping!
+</small>
+```
+
+## Dropdown
+
+The dropdown component allows you to build a custom select with the same style as the native select. See Dropdown.Select your favorite French dessert...Crème brûléeMacaronsTarte tatinÉclair
